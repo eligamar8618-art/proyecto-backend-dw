@@ -1,0 +1,5 @@
+# Ignorar dependencias (muy pesadas, se regeneran con 'npm install')
+node_modules/
+
+# Ignorar variables sensibles (contienen contraseñas de DB)
+.env
